@@ -29,5 +29,7 @@ Visualización → Dashboard con indicadores y alarmas
 
 
 ## Parte 2
-[CIERRE PARTE 2](./CIERRE_Etapa_2_RETO.pdf)
+[PARTE 2](./CIERRE_Etapa_2_RETO.pdf)
 
+## Part 3
+[Parte 3](./CIERRE_Etapa3.pdf)
